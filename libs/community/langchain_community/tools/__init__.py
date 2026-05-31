@@ -333,6 +333,10 @@ if TYPE_CHECKING:
         ZapierNLAListActions,
         ZapierNLARunAction,
     )
+    from langchain_community.tools.misakanet.tool import (
+        MisakaNetSearchInput,
+        MisakaNetSearchTool,
+    )
     from langchain_community.tools.zenguard.tool import (
         Detector,
         ZenGuardInput,
@@ -637,6 +641,8 @@ _module_lookup = {
     "ZapierNLAListActions": "langchain_community.tools.zapier.tool",
     "ZapierNLARunAction": "langchain_community.tools.zapier.tool",
     "ZenGuardInput": "langchain_community.tools.zenguard.tool",
+    "MisakaNetSearchInput": "langchain_community.tools.misakanet.tool",
+    "MisakaNetSearchTool": "langchain_community.tools.misakanet.tool",
     "ZenGuardTool": "langchain_community.tools.zenguard.tool",
     "authenticate": "langchain_community.tools.office365.utils",
     "format_tool_to_openai_function": "langchain_community.tools.convert_to_openai",
